@@ -1,4 +1,4 @@
-# Bienvenido 🐒 🐙 
+# Bienvenido 👻 ➕ 🐒 🐙
 
 ## Nuestro contenido:
 
