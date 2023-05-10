@@ -1,0 +1,1 @@
+[Pros y contras de herramientas usadas para pruebas VRT](https://github.com/fanpay/tsdc_ghost/wiki/Cypress-Vs-Kraken)
