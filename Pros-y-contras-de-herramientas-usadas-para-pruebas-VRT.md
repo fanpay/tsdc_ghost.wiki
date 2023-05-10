@@ -1,1 +1,6 @@
-[Pros y contras de herramientas usadas para pruebas VRT](https://github.com/fanpay/tsdc_ghost/wiki/Cypress-Vs-Kraken)
+A continuación se hace una comparación entre las herramientas Resemble.js y Backstop.js
+
+Herramienta | Ventajas 👍🏼 | Desventajas 👎🏼 
+:--: | -- | --
+Resemble.js | <ul><li>Facil configuración.</li> <li>Facil instalación y es opensource.</li> <li>Uso de Javascript, lenguaje actualmente muy popular.</li> <li>La curva de aprendizaje es baja.</li> <li> Flexibilidad para manipular/recorrer el DOM.</li> | <ul> <li>Ofrece únicamente las funcionalidades de análisis y comparación de imágenes y cede al desarrollador la responsabilidad de integrarlas con otras herramientas para automatizar la generación de reportes.</li> <li>Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta y los parámetros que se eligen para la función.</li> </ul> |
+Backstop.js | <ul><li>Facil configuración.</li> <li>Facil instalación y es opensource.</li><li>La herramienta integra la comparación de imágenes con el manejo de escenarios y su ejecución en un navegador, de tal forma que los reportes son generados de forma automática en un formato sólido de HTML.</li> </ul>| <ul><li>Limita el alcance, dado que se basa en Puppeteer, la cual es una librería que permite automatizar los navegadores de Chrome únicamente.</li> <li>Los porcentajes de diferencia calculados no son absolutos y pueden variar según la herramienta y los parámetros que se eligen para la función.</li> </ul> |
