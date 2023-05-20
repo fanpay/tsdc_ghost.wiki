@@ -1,0 +1,10 @@
+---
+#### Entrega semana 7
+Total escenarios 93 
+* [Código de los escenarios de prueba Cypres ( 91 Escenarios ) ](https://github.com/fanpay/tsdc_ghost/tree/main/cypress/4.44.0_data_random)
+* [Código de los escenarios de prueba Kraken ( 2 Escenarios ) ](https://github.com/fanpay/tsdc_ghost/tree/main/kraken/4.44.0_data_random)
+* Descripción de las estrategias usadas
+  - [Cypress](https://github.com/fanpay/tsdc_ghost/blob/main/cypress/4.44.0_data_random/README.md#estrategias-de-generaci%C3%B3n-de-datos-aleatorios-usados-y-uso-en-los-escenarios-de-pruebas)
+  - [Kraken](https://github.com/fanpay/tsdc_ghost/blob/main/kraken/4.44.0_data_random/README.md#estrategias-de-generaci%C3%B3n-de-datos-aleatorios-usados-y-uso-en-los-escenarios-de-pruebas)
+* [Reporte de Incidencias](https://github.com/fanpay/tsdc_ghost/issues)
+---
