@@ -8,3 +8,9 @@ Total escenarios 93
   - [Kraken](https://github.com/fanpay/tsdc_ghost/blob/main/kraken/4.44.0_data_random/README.md#estrategias-de-generaci%C3%B3n-de-datos-aleatorios-usados-y-uso-en-los-escenarios-de-pruebas)
 * [Reporte de Incidencias](https://github.com/fanpay/tsdc_ghost/issues)
 ---
+#### Entrega semana 8
+* [Estrategia de pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/cypress/4.44.0_data_random)
+* [Inventario de pruebas exploratorias](aaa)
+* [Reporte de incidencias](https://github.com/fanpay/tsdc_ghost/issues)
+* [Retrospectiva](aaaa)
+* [Repositorio](https://github.com/fanpay/tsdc_ghost/tree/main/semana_8)
