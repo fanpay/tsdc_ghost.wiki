@@ -20,6 +20,7 @@ Total escenarios 93
 ---
 #### Entrega semana 8
 * [Estrategia de pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/cypress/4.44.0_data_random)
+   - [Gantt del presupuesto](https://uniandes-my.sharepoint.com/:x:/g/personal/f_payan_uniandes_edu_co/EVHz80gi7BJBr7elGTWD3S0BI__w693vNU_TCpYr26EgJg?e=1NxqF4)
 * [Inventario de pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/f_payan_uniandes_edu_co/EVhFKdzAtXhDvKFNyeN-snQBeZ3FqfAz-okdvTgpSpB5OQ?e=ITXjGs)
 * [Repositorio con el código de las pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/semana_8)
 * [Video](https://music.youtube.com/watch?v=gmZNjg4-gns&list=RDAMVMgmZNjg4-gns)
