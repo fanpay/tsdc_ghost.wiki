@@ -15,4 +15,4 @@ Total escenarios 93
 * [Repositorio con el código de las pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/semana_8)
 * [Video](https://music.youtube.com/watch?v=gmZNjg4-gns&list=RDAMVMgmZNjg4-gns)
 * [Reporte de incidencias (40 issues)](https://github.com/fanpay/tsdc_ghost/issues)
-* [Retrospectiva](retro)
+* [Retrospectiva](https://github.com/fanpay/tsdc_ghost/wiki/Retrospectiva)
