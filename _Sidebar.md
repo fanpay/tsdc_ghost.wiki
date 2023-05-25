@@ -10,7 +10,7 @@ Total escenarios 93
 ---
 #### Entrega semana 8
 * [Estrategia de pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/cypress/4.44.0_data_random)
-* [Inventario de pruebas exploratorias](aaa)
+* [Inventario de pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/f_payan_uniandes_edu_co/EVhFKdzAtXhDvKFNyeN-snQBeZ3FqfAz-okdvTgpSpB5OQ?e=ITXjGs)
 * [Reporte de incidencias](https://github.com/fanpay/tsdc_ghost/issues)
 * [Retrospectiva](aaaa)
 * [Repositorio](https://github.com/fanpay/tsdc_ghost/tree/main/semana_8)
