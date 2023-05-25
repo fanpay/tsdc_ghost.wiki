@@ -22,5 +22,6 @@ Total escenarios 93
 * [Estrategia de pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/cypress/4.44.0_data_random)
 * [Inventario de pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/f_payan_uniandes_edu_co/EVhFKdzAtXhDvKFNyeN-snQBeZ3FqfAz-okdvTgpSpB5OQ?e=ITXjGs)
 * [Repositorio con el código de las pruebas](https://github.com/fanpay/tsdc_ghost/tree/main/semana_8)
+* [Video](https://music.youtube.com/watch?v=gmZNjg4-gns&list=RDAMVMgmZNjg4-gns)
 * [Reporte de incidencias](https://github.com/fanpay/tsdc_ghost/issues)
 * [Retrospectiva](aaaa)
