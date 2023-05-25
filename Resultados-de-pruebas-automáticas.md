@@ -79,7 +79,7 @@ Con la herramienta RIPuppet los eventos generados con exito fueron capturados co
 
 ## [monkey-cypress](https://github.com/TheSoftwareDesignLab/monkey-cypress)
 ### Contra
-* El reporte es difícil de entender o resumir.
+* El reporte es difícil de entender o resumir. 
 * Es sensible a los parámetros de configuración.
 * No genera un reporte de errores adaptado al usuario.
 * No tiene memoria de ejecución para controlar los caminos que el monkey ya ha explorado. Hay una alta probabilidad de que ejecute la misma instrucción sin sentido se ejecute varias veces. 
