@@ -106,7 +106,7 @@ Soy muy dedicada y siempre estoy de una u otra forma haciendo alguna actividad c
 
 ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?
 -- | -- | --
-Hacer mejor uso de las herramientas como GitHub, Kanban, Slack entre otros. | Porque puedo estar al día con la información relacionada a mis compañeros y al proyecto. | Revisar una vez al día estas herramientas para ver si existen novedades, o si soy yo quien las debe comunicar.
+Hacer mejor uso de las herramientas como GitHub, Slack entre otros. | Porque puedo estar al día con la información relacionada a mis compañeros y al proyecto. | Revisar una vez al día estas herramientas para ver si existen novedades, o si soy yo quien las debe comunicar.
 
 ### Acciones concretas para la siguiente iteración
 
