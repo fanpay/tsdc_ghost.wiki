@@ -16,7 +16,7 @@ Empezar el desarrollo del proyecto con anticipación y terminar lo comprometido 
 
 ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto? | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?
 -- | -- | --
-Gestionar con exactitud el tablero Kanban. | Las tareas se crean en el proyecto pero no las actualizo acorde voy avanzando en mis actividades y es bueno dar la visibilidad al equipo; siento que por dar mi update por el chat no gestionó con exactitud el tablero. | Antes de anunciar mis avances al equipo por el canal de comunicación, debo actualizar primero el tablero y enviar un screen al equipo del estado de mis actividades.
+Gestionar con exactitud las incidencias reportadas. | Las incidencias se crean en el repositorio pero no las actualizo acorde voy avanzando en mis actividades y es bueno dar la visibilidad al equipo; siento que por dar mi update por el chat no gestionó con las incidencias en el sistema. | Antes de anunciar mis avances al equipo por el canal de comunicación, debo actualizar primero el tablero y enviar un screen al equipo del estado de mis actividades.
 
 ### Reflexión Integrante 2 (Fabián Andrés Payan Meneses)
 
@@ -68,11 +68,6 @@ Gestionar con exactitud el tablero Kanban. | Las tareas se crean en el proyecto
             <td>Esto ayuda a nivelar conocimientos con los demás integrantes del equipo</td>
             <td>Realizar pair programming cuando sea requerido por alguno de los integrantes</td>
         </tr>
-        <tr>
-            <td>Fomentar el uso de las herramientas de análisis estático: Sonarqube</td>
-            <td>Realizar una revisión diaria de cómo va el código del proyecto en Sonar y crear los issues en el tablero Kanban y asignar a los posibles colaboradores.</td>
-            <td>Esto ayuda a mejorar la calidad del código entregado junto a las pruebas unitarias</td>
-        </tr>
     </tbody>
 </table>
 
@@ -84,16 +79,11 @@ Gestionar con exactitud el tablero Kanban. | Las tareas se crean en el proyecto
             <td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td>
         </tr>
         <tr>
-            <td>Dar un mejor detalle de las actividades a realizar en el tablero Kanban</td>
-            <td>Con esto se dará más claridad al equipo con las funcionalidades esperadas en el ticket asignado</td>
-            <td>Realizar una descripción más detallada de las actividades del ticket para los restantes sprints del proyecto</td>
-        </tr>
-        <tr>
             <td>Mejorar la administración del tiempo dedicado a los issues y procrastinación</td>
             <td>Para obtener una mejor relación de estabilidad entre estudio y vida personal</td>
             <td>
                 <ul>
-                    <li>Utilizar técnicas pomodoro al momento de trabajar en los issues.</li>
+                    <li>Utilizar técnicas `pomodoro` al momento de trabajar en los issues.</li>
                     <li>Eliminar las distracciones posibles durante el momento de concentración como dispositivos móviles o páginas de video.</li>
             </td>
         </tr>
